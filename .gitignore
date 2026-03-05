@@ -1,2 +1,3 @@
 *.png
-picures
+picures/*  # ignore everything in pictures folder
+!pictures/pie/   # do not ignore pictures/data/contents
